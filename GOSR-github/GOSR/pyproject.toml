@@ -1,0 +1,8 @@
+[project]
+name = "gosr-runtime"
+version = "0.1.0"
+description = "Game-play Opportunistic System Recognition runtime scaffold"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+py-modules = []

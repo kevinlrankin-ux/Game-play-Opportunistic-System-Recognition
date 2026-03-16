@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GOSR Output",
+  "type": "object",
+  "required": [
+    "executive_summary",
+    "niche_candidates",
+    "friction_first_ranking_matrix",
+    "traffic_light_investability",
+    "market_entry_difficulty",
+    "first_3_moves",
+    "risks_and_failure_modes",
+    "data_gaps_and_validation_tasks",
+    "low_energy_language"
+  ],
+  "properties": {
+    "executive_summary": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "niche_candidates": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "friction_first_ranking_matrix": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "traffic_light_investability": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "market_entry_difficulty": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "first_3_moves": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "risks_and_failure_modes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "data_gaps_and_validation_tasks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "low_energy_language": {
+      "type": "object"
+    }
+  }
+}
